@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>" />
+  <title>iaDaina — Portal Oficial de novetats en la aplicació Web</title>
+  <!-- Base -->
+  <link rel="stylesheet" href="styles/base/variables.css" />
+  <link rel="stylesheet" href="styles/base/reset.css" />
+  <!-- Estructura de la pàgina -->
+  <link rel="stylesheet" href="styles/layout/header.css" />
+  <link rel="stylesheet" href="styles/layout/page.css" />
+  <link rel="stylesheet" href="styles/layout/footer.css" />
+  <!-- Components -->
+  <link rel="stylesheet" href="styles/components/buttons.css" />
+  <link rel="stylesheet" href="styles/components/version-pill.css" />
+  <link rel="stylesheet" href="styles/components/tabs.css" />
+  <link rel="stylesheet" href="styles/components/release-history.css" />
+  <link rel="stylesheet" href="styles/components/whats-new.css" />
+  <link rel="stylesheet" href="styles/components/pdf-viewer.css" />
+  <link rel="stylesheet" href="styles/components/cards.css" />
+  <link rel="stylesheet" href="styles/components/stage-blocks.css" />
+  <link rel="stylesheet" href="styles/components/shortcuts-table.css" />
+  <link rel="stylesheet" href="styles/components/notice.css" />
+  <!-- Accessibilitat (sempre l'últim) -->
+  <link rel="stylesheet" href="styles/base/accessibility.css" />
+</head>
+<body>
+<header>
+  <div class="badge-top">Ideal per a pissarres tàctils</div>
+  <div class="version-pill">
+    <span class="dot"></span>
+    <span id="version-label">Carregant última versió disponible...</span>
+  </div>
+  <h1>🏫 iaDaina — Portal Oficial de novetats en la aplicació Web</h1>
+  <p>Recurs educatiu interactiu per al reforç i l'aprenentatge pas a pas des d'Educació Infantil fins a Batxillerat.
+    <br />
+    <a href="https://evalvgal.github.io/iaDainaWeb/" target="_blank" rel="noopener">https://evalvgal.github.io/iaDainaWeb/</a>
+  </p>
+</header>
+
+<section class="download-box tabs-container">
+  <nav class="tabs folder-tabs download-tabs" role="tablist">
+    <button class="tab-btn active" data-tab="tab-novetats">✨ Què hi ha de nou?</button>
+    <button class="tab-btn" data-tab="tab-pdf">📘 PDF</button>
+    <button class="tab-btn" data-tab="tab-versions-antigues">🕒 Versions antigues</button>
+  </nav>
+
+  <div class="folder-body">
+    <!-- PESTANYA QUÈ HI HA DE NOU? (es omple amb la release publicada) -->
+    <div id="tab-novetats" class="tab-panel active">
+      <div id="whats-new" class="whats-new" aria-live="polite">
+        <p class="old-releases-empty">Carregant novetats...</p>
+      </div>
+    </div>
+
+    <!-- PESTANYA MANUAL PDF -->
+    <!--<div id="tab-pdf" class="tab-panel">
+      <div class="btn-group">
+        <a href="Manual/iaDainaWeb-v1.1.0-Alpha.3.pdf" download="iaDainaWeb-v1.1.0-Alpha.3.pdf" class="btn btn-manual">
+          <span>📘 Descarrega el Manual de l'aplicació</span>
+          <small>Document PDF (.pdf)</small>
+        </a>
+        <a id="btn-view-manual" href="Manual/iaDainaWeb-v1.1.0-Alpha.3.pdf" target="_blank" rel="noopener" class="btn btn-look">
+          <span>👀 Veure el Manual d'iaDaina</span>
+          <small>Document PDF (.pdf)</small>
+        </a>
+      </div>
+    </div>-->
+
+    <!-- PESTANYA VERSIONS ANTIGUES -->
+    <div id="tab-versions-antigues" class="tab-panel">
+      <div id="old-releases-filter" class="old-releases-filter"></div>
+      <div id="old-releases-list" class="old-releases-list">
+        <p class="old-releases-empty">Carregant versions anteriors...</p>
+      </div>
+      <div id="old-releases-pagination" class="old-releases-pagination"></div>
+      <div class="old-releases-footer">
+        <a href="https://github.com/evalvgal/iaDainaWeb-releases/releases" target="_blank" rel="noopener">Veure totes les versions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="tabs-container">
+  <nav class="tabs folder-tabs" role="tablist">
+    <button class="tab-btn active" data-tab="continguts">📚 Guia ràpida</button>
+    <button class="tab-btn" data-tab="dreceres">⌨️ Dreceres de teclat</button>
+  </nav>
+
+  <div class="folder-body">
+    <!-- PESTANYA 1: GUIA RÀPIDA -->
+    <section id="continguts" class="tab-panel active" data-include="partials/quick-guide.html" aria-busy="true"></section>
+
+    <!-- PESTANYA 2: DRECERES DE TECLAT -->
+    <section id="dreceres" class="tab-panel" data-include="partials/keyboard-shortcuts.html" aria-busy="true"></section>
+  </div>
+</main>
+
+<noscript>
+  <p class="partial-error">Cal activar JavaScript al navegador per veure tot el contingut d'aquesta pàgina.</p>
+</noscript>
+
+<footer>
+  <p><strong>iaDaina</strong> — Projecte educatiu obert desenvolupat per <a href="https://www.linkedin.com/in/eva-valverde-galcerán-48791160/" target="_blank" rel="noopener">Eva Valverde Galceran</a>.</p>
+  <p style="margin-top: 0.35rem;">Vols proposar millores o informar d'un error? Envia un mail a <a href="mailto:evalovemates@gmail.com">evalovemates@gmail.com</a>.</p>
+</footer>
+
+<script type="module" src="scripts/main.js"></script>
+
+</body>
+</html>

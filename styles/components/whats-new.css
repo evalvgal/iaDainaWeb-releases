@@ -1,0 +1,92 @@
+/* ============================================================
+   Pestanya «Què hi ha de nou?»
+   ============================================================ */
+
+.whats-new-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.whats-new-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.whats-new-title h3 {
+  margin: 0;
+  font-size: clamp(1.05rem, 3vw, 1.2rem);
+  color: var(--text);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.whats-new-date {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.whats-new-body {
+  color: var(--text);
+  font-size: clamp(0.9rem, 2.5vw, 0.97rem);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.whats-new-body h4 {
+  margin: 1.1rem 0 0.4rem;
+  font-size: 1rem;
+  color: var(--primary-dark);
+}
+
+.whats-new-body h4:first-child {
+  margin-top: 0;
+}
+
+.whats-new-body p {
+  margin: 0 0 0.5rem;
+}
+
+.whats-new-body ul {
+  margin: 0 0 0.5rem;
+  padding-left: 1.25rem;
+}
+
+.whats-new-body li {
+  margin-bottom: 0.3rem;
+}
+
+.whats-new-body a {
+  color: var(--primary);
+}
+
+.whats-new-body code {
+  background: #f1f5f9;
+  padding: 0.05rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* El botó del .txt generat al navegador ha de veure's igual que l'enllaç */
+button.old-release-link {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Subcomentari d'un commit (cos del commit, sota el títol) */
+.whats-new-body .commit-detail {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.88em;
+  color: var(--muted);
+}
