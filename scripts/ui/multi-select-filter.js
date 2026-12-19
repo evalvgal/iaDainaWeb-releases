@@ -8,7 +8,8 @@
  *
  * Marcatge HTML necessari (vegeu partials/buttons.html o partials/keyboard-shortcuts.html):
  *   <details id="{prefix}-filter"> amb un <summary> i un <div class="multi-select-panel">,
- *   un <span id="{prefix}-summary"> amb el text del resum i un <button id="{prefix}-clear">.
+ *   un <span id="{prefix}-summary"> amb el text del resum i, al costat del desplegable,
+ *   un <button id="{prefix}-clear" hidden> («Neteja (N)», només visible si hi ha res marcat).
  *
  * Opcions:
  *   prefix        prefix dels id del desplegable (p. ex. 'button-activity')
@@ -87,6 +88,9 @@ export function initMultiSelectFilter({ prefix, tableId, allLabel, selectedLabel
       row.style.display = matches ? '' : 'none';
     });
     updateSummary(selected);
+
+    clearButton.hidden = selected.length === 0;
+    clearButton.textContent = `Neteja (${selected.length})`;
   }
 
   function closeDropdown(returnFocus = false) {
@@ -97,9 +101,11 @@ export function initMultiSelectFilter({ prefix, tableId, allLabel, selectedLabel
 
   panel.addEventListener('change', applyFilter);
 
+  // El botó s'amaga en netejar, així que el focus passa al desplegable per no perdre'l.
   clearButton.addEventListener('click', () => {
     checkboxes.forEach((box) => { box.checked = false; });
     applyFilter();
+    dropdown.querySelector('summary').focus();
   });
 
   // Es tanca en fer clic fora, en prémer Escape o en sortir-ne amb el teclat.

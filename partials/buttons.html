@@ -1,15 +1,17 @@
 <div class="filter-bar">
   <div class="filter-field">
     <span class="filter-label" id="button-activity-label">Activitat</span>
-    <details class="multi-select" id="button-activity-filter">
-      <summary aria-labelledby="button-activity-label button-activity-summary">
-        <span class="multi-select-value" id="button-activity-summary">Totes les activitats</span>
-      </summary>
-      <div class="multi-select-panel">
-        <button type="button" class="multi-select-clear" id="button-activity-clear">Netejar selecció</button>
-        <!-- Les activitats (caselles) es generen a partir de les files de la taula -->
-      </div>
-    </details>
+    <div class="filter-controls">
+      <details class="multi-select" id="button-activity-filter">
+        <summary aria-labelledby="button-activity-label button-activity-summary">
+          <span class="multi-select-value" id="button-activity-summary">Totes les activitats</span>
+        </summary>
+        <div class="multi-select-panel">
+          <!-- Les activitats (caselles) es generen a partir de les files de la taula -->
+        </div>
+      </details>
+      <button type="button" class="filter-clear" id="button-activity-clear" hidden>Neteja (0)</button>
+    </div>
   </div>
 </div>
 

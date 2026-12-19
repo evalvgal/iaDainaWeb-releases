@@ -81,13 +81,48 @@ kbd {
 }
 
 .filter-field {
-  position: relative;
   display: flex;
   flex-direction: column;
   gap: 0.3rem;
   flex: 1 1 280px;
-  max-width: 480px;
+  max-width: 560px;
   min-width: 0;
+}
+
+/* Desplegable + botó «Neteja (N)» al costat, com a «Versions antigues» */
+.filter-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.multi-select {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.filter-clear {
+  flex-shrink: 0;
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 0.45rem 0.75rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  min-height: 44px;
+}
+
+.filter-clear:hover {
+  background: #fee2e2;
+}
+
+.filter-clear[hidden] {
+  display: none;
 }
 
 .filter-label {
@@ -149,21 +184,6 @@ kbd {
   border-radius: 8px;
   background: var(--card);
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.15);
-}
-
-.multi-select-clear {
-  display: block;
-  width: 100%;
-  margin-bottom: 0.25rem;
-  padding: 0.5rem 0.75rem;
-  min-height: 44px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: #f1f5f9;
-  color: var(--text);
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
 }
 
 .multi-select-group {
