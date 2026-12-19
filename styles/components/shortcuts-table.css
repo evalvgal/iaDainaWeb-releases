@@ -61,6 +61,17 @@ kbd {
   white-space: nowrap;
 }
 
+/* Pestanya «Botons d'iaDaina» */
+.btn-chip {
+  display: inline-block;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
 @media (max-width: 640px) {
   /* Taula de dreceres per aplicació: cada fila es converteix en una targeta */
   .table-responsive:has(.table-stack) {

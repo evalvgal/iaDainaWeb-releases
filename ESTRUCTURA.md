@@ -12,6 +12,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
     partials/                         Contingut gran, carregat dins les pestanyes
       quick-guide.html                  Pestanya «Guia ràpida» (per etapes)
       keyboard-shortcuts.html           Pestanya «Dreceres de teclat»
+      buttons.html                      Pestanya «Botons d'iaDaina»
     Manual/                           PDF del manual (no inclòs en aquest paquet)
 
     styles/
@@ -32,7 +33,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
         pdf-viewer.css                  Visor del manual PDF
         cards.css                       Targetes i graella de 2 columnes
         stage-blocks.css                Blocs per etapa educativa
-        shortcuts-table.css             Cercador i taules de dreceres
+        shortcuts-table.css             Cercador i taules de dreceres i botons
         notice.css                      Notes i missatges d'error
 
     scripts/
@@ -49,7 +50,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
       ui/
         tabs.js                         Pestanyes (ratolí, tàctil i teclat)
         pdf-viewer.js                   Pestanya del manual PDF
-        shortcut-search.js              Cercador de dreceres
+        shortcut-search.js              Cercadors de dreceres i de botons
         icons.js                        Emojis reutilitzats (icona del botó «Codi font»)
         latest-release.js               Etiqueta de la capçalera amb l'última versió
         download-section.js             Orquestra la secció de descàrregues
@@ -68,6 +69,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
 |-------------------------------------------|-----------------------------------------------------------------|
 | Afegir una activitat a la guia ràpida     | partials/quick-guide.html                                       |
 | Afegir una drecera de teclat              | partials/keyboard-shortcuts.html (amb data-label a cada cel·la) |
+| Afegir un botó a la taula de botons       | partials/buttons.html (amb data-label a cada cel·la)            |
 | Canviar colors                            | styles/base/variables.css                                       |
 | Canviar el repositori de GitHub           | scripts/config.js                                               |
 | Canviar la versió mínima d'un sistema     | index.html (línies «Requereix ...»)                             |
