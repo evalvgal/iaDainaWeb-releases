@@ -1,19 +1,14 @@
-/** Cercadors de les taules de la pestanya «Dreceres de teclat» i de la pestanya «Botons d'iaDaina». */
+/** Cercador de la taula de la pestanya «Dreceres de teclat». */
 
-function bindTableSearch(inputId, tableId) {
-  const input = document.getElementById(inputId);
+export function initShortcutSearch() {
+  const input = document.getElementById('shortcut-search');
   if (!input) return;
 
   input.addEventListener('input', () => {
     const query = input.value.toLowerCase().trim();
-    document.querySelectorAll(`#${tableId} tbody tr`).forEach((row) => {
+    document.querySelectorAll('#apps-shortcut-table tbody tr').forEach((row) => {
       const text = row.textContent.toLowerCase();
       row.style.display = text.includes(query) ? '' : 'none';
     });
   });
-}
-
-export function initShortcutSearch() {
-  bindTableSearch('shortcut-search', 'apps-shortcut-table');
-  bindTableSearch('button-search', 'buttons-table');
 }
