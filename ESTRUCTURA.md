@@ -50,7 +50,8 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
       ui/
         tabs.js                         Pestanyes (ratolí, tàctil i teclat)
         pdf-viewer.js                   Pestanya del manual PDF
-        shortcut-search.js              Cercadors de dreceres i de botons
+        shortcut-search.js              Cercador de dreceres
+        button-filters.js               Filtre d'Activitat (selecció múltiple) de la pestanya Botons
         icons.js                        Emojis reutilitzats (icona del botó «Codi font»)
         latest-release.js               Etiqueta de la capçalera amb l'última versió
         download-section.js             Orquestra la secció de descàrregues
@@ -69,7 +70,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
 |-------------------------------------------|-----------------------------------------------------------------|
 | Afegir una activitat a la guia ràpida     | partials/quick-guide.html                                       |
 | Afegir una drecera de teclat              | partials/keyboard-shortcuts.html (amb data-label a cada cel·la) |
-| Afegir un botó a la taula de botons       | partials/buttons.html (amb data-label a cada cel·la)            |
+| Afegir un botó a la taula de botons       | partials/buttons.html (fila amb data-etapa i data-activitat; el filtre d'activitats s'actualitza sol) |
 | Canviar colors                            | styles/base/variables.css                                       |
 | Canviar el repositori de GitHub           | scripts/config.js                                               |
 | Canviar la versió mínima d'un sistema     | index.html (línies «Requereix ...»)                             |
