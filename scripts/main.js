@@ -9,7 +9,7 @@
 import { loadPartials } from './core/partials.js';
 import { initTabs } from './ui/tabs.js';
 import { initPdfViewer } from './ui/pdf-viewer.js';
-import { initShortcutSearch } from './ui/shortcut-search.js';
+import { initShortcutFilters } from './ui/shortcut-filters.js';
 import { initButtonFilters } from './ui/button-filters.js';
 import { initDownloadSection } from './ui/download-section.js';
 
@@ -18,7 +18,7 @@ async function startApp() {
 
   initTabs();
   initPdfViewer();
-  initShortcutSearch();
+  initShortcutFilters();
   initButtonFilters();
   initDownloadSection();
 }

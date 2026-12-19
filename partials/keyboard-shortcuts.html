@@ -1,4 +1,17 @@
-<input type="search" id="shortcut-search" class="search-box" aria-label="Cerca dreceres de teclat" placeholder="🔍 Cerca una aplicació o tecla (ex: Sintaxi, F11, Fraccions, Intro)..." />
+<div class="filter-bar">
+  <div class="filter-field">
+    <span class="filter-label" id="shortcut-app-label">Aplicació</span>
+    <details class="multi-select" id="shortcut-app-filter">
+      <summary aria-labelledby="shortcut-app-label shortcut-app-summary">
+        <span class="multi-select-value" id="shortcut-app-summary">Totes les aplicacions</span>
+      </summary>
+      <div class="multi-select-panel">
+        <button type="button" class="multi-select-clear" id="shortcut-app-clear">Netejar selecció</button>
+        <!-- Les aplicacions (caselles) es generen a partir de les files de la taula -->
+      </div>
+    </details>
+  </div>
+</div>
 
 <h3 style="margin-bottom: 0.75rem;">Dreceres generals (tota l'aplicació)</h3>
 <div class="table-responsive">

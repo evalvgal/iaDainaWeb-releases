@@ -50,8 +50,9 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
       ui/
         tabs.js                         Pestanyes (ratolí, tàctil i teclat)
         pdf-viewer.js                   Pestanya del manual PDF
-        shortcut-search.js              Cercador de dreceres
-        button-filters.js               Filtre d'Activitat (selecció múltiple) de la pestanya Botons
+        multi-select-filter.js          Filtre genèric de selecció múltiple (desplegable amb caselles)
+        shortcut-filters.js             Filtre d'Aplicació de la pestanya Dreceres de teclat
+        button-filters.js               Filtre d'Activitat de la pestanya Botons
         icons.js                        Emojis reutilitzats (icona del botó «Codi font»)
         latest-release.js               Etiqueta de la capçalera amb l'última versió
         download-section.js             Orquestra la secció de descàrregues
