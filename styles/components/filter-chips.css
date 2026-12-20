@@ -1,0 +1,57 @@
+/* ============================================================
+   Etiquetes verdes dels filtres seleccionats
+   (compartides per Dreceres de teclat, Botons d'iaDaina i Versions antigues)
+   ============================================================ */
+
+.filter-chips {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.filter-chips[hidden] {
+  display: none;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 100%;
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+  border-radius: 999px;
+  padding: 0.3rem 0.5rem 0.3rem 0.85rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition: background 0.15s;
+  min-height: 44px;
+}
+
+.filter-chip:hover {
+  background: #dcfce7;
+}
+
+.filter-chip-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: #dcfce7;
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.filter-chip:hover .filter-chip-close {
+  background: #bbf7d0;
+}

@@ -32,9 +32,23 @@ export function initReleaseHistory() {
 
   if (filterContainer) {
     filterContainer.addEventListener('click', (event) => {
+      // Etiqueta verda: treu aquell filtre i passa el focus a l'etiqueta següent
+      // (o al desplegable si no en queda cap), perquè el teclat no el perdi.
+      const chip = event.target.closest('.filter-chip');
+      if (chip) {
+        const chips = document.getElementById('version-filter-chips');
+        const index = Array.from(chips.children).indexOf(chip);
+        setVersionSelected(decodeURIComponent(chip.dataset.versionKey || ''), false);
+        refreshAfterFilterChange();
+        const next = chips.children[Math.min(index, chips.children.length - 1)];
+        (next || document.getElementById('version-multiselect-toggle')).focus();
+        return;
+      }
       if (event.target.closest('#clear-version-filter')) {
         clearSelectedVersions();
         refreshAfterFilterChange();
+        // El botó «Neteja» s'amaga en prémer-lo: el focus passa al desplegable.
+        document.getElementById('version-multiselect-toggle').focus();
         return;
       }
       if (event.target.closest('#version-multiselect-toggle')) {

@@ -48,6 +48,17 @@ export function setDropdownOpen(isOpen) {
   state.isDropdownOpen = isOpen;
 }
 
+/**
+ * Versions triades, en l'ordre en què s'han anat triant (un Set conserva l'ordre d'inserció):
+ * és l'ordre de les etiquetes verdes del filtre.
+ */
+export function getSelectedVersions() {
+  return Array.from(state.selectedKeys).map((key) => {
+    const release = state.releases.find((item) => getReleaseVersionKey(item) === key);
+    return { key, label: release ? (release.tag_name || release.name || key) : key };
+  });
+}
+
 /** Text del botó del desplegable: «Totes les versions», les seleccionades o un recompte. */
 export function getVersionSummaryText() {
   if (state.selectedKeys.size === 0) return 'Totes les versions';

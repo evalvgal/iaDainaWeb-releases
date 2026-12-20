@@ -33,7 +33,8 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
         pdf-viewer.css                  Visor del manual PDF
         cards.css                       Targetes i graella de 2 columnes
         stage-blocks.css                Blocs per etapa educativa
-        shortcuts-table.css             Cercador i taules de dreceres i botons
+        shortcuts-table.css             Taules de dreceres i botons i filtres amb desplegable
+        filter-chips.css                Etiquetes verdes dels filtres (dreceres, botons i versions antigues)
         notice.css                      Notes i missatges d'error
 
     scripts/

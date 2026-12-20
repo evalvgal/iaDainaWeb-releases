@@ -1,6 +1,6 @@
 import { escapeHtml } from '../../core/html.js';
 import { getReleaseVersionKey } from '../../services/release-assets.js';
-import { getState, getVersionSummaryText } from './state.js';
+import { getSelectedVersions, getState, getVersionSummaryText } from './state.js';
 
 /**
  * Filtre de versions (desplegable amb caselles).
@@ -45,12 +45,29 @@ export function renderFilter() {
       </div>
       <button type="button" class="version-filter-clear" id="clear-version-filter" hidden></button>
     </div>
+    <div class="filter-chips" id="version-filter-chips" role="group" aria-label="Filtres seleccionats" hidden></div>
   `;
 
   updateFilterUI();
 }
 
-/** Sincronitza el desplegable amb l'estat (obert/tancat, caselles, resum i botó «Neteja»). */
+/** Etiquetes verdes: una per cada versió triada; en prémer-ne una es treu aquell filtre. */
+function renderChips() {
+  const chips = document.getElementById('version-filter-chips');
+  if (!chips) return;
+
+  const selected = getSelectedVersions();
+  chips.innerHTML = selected.map(({ key, label }) => `
+    <button type="button" class="filter-chip" data-version-key="${encodeURIComponent(key)}"
+            title="Treure aquest filtre" aria-label="Treure el filtre: ${escapeHtml(label)}">
+      <span>${escapeHtml(label)}</span>
+      <span class="filter-chip-close" aria-hidden="true">✕</span>
+    </button>
+  `).join('');
+  chips.hidden = selected.length === 0;
+}
+
+/** Sincronitza el desplegable amb l'estat (obert/tancat, caselles, resum, botó «Neteja» i etiquetes). */
 export function updateFilterUI() {
   const dropdown = document.getElementById('version-multiselect');
   if (!dropdown) return;
@@ -73,4 +90,6 @@ export function updateFilterUI() {
     clearButton.hidden = selectedKeys.size === 0;
     clearButton.textContent = `Neteja (${selectedKeys.size})`;
   }
+
+  renderChips();
 }
