@@ -1,18 +1,19 @@
 <div class="filter-bar">
   <div class="filter-field">
-    <span class="filter-label" id="shortcut-app-label">Aplicació</span>
+    <span class="filter-label" id="shortcut-activity-label">Filtra per activitat</span>
     <div class="filter-controls">
-      <details class="multi-select" id="shortcut-app-filter">
-        <summary aria-labelledby="shortcut-app-label shortcut-app-summary">
-          <span class="multi-select-value" id="shortcut-app-summary">Totes les aplicacions</span>
+      <details class="multi-select" id="shortcut-activity-filter">
+        <summary aria-labelledby="shortcut-activity-label shortcut-activity-summary">
+          <span class="multi-select-value" id="shortcut-activity-summary">Totes les activitats</span>
         </summary>
         <div class="multi-select-panel">
-          <!-- Les aplicacions (caselles) es generen a partir de les files de la taula -->
+          <!-- Les activitats (caselles) es generen a partir de les files de la taula -->
         </div>
       </details>
-      <button type="button" class="filter-clear" id="shortcut-app-clear" hidden>Neteja (0)</button>
+      <button type="button" class="filter-clear" id="shortcut-activity-clear" hidden>Neteja (0)</button>
     </div>
   </div>
+  <div class="filter-chips" id="shortcut-activity-chips" role="group" aria-label="Filtres seleccionats" hidden></div>
 </div>
 
 <h3 style="margin-bottom: 0.75rem;">Dreceres generals (tota l'aplicació)</h3>
@@ -37,39 +38,39 @@
   </table>
 </div>
 
-<h3 style="margin-bottom: 0.75rem;">Dreceres per aplicació</h3>
+<h3 style="margin-bottom: 0.75rem;">Dreceres per activitat</h3>
 <div class="table-responsive">
   <table class="shortcut-table table-stack" id="apps-shortcut-table">
     <thead>
       <tr>
         <th style="width: 20%;">Etapa</th>
-        <th style="width: 28%;">Aplicació</th>
+        <th style="width: 28%;">Activitat</th>
         <th style="width: 22%;">Tecla</th>
         <th>Funció</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td data-label="Etapa">Infantil</td><td data-label="Aplicació">Dibuix animat</td><td data-label="Tecla"><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd></td><td data-label="Funció">Desfà o refà l'últim traç.</td></tr>
+      <tr><td data-label="Etapa">Infantil</td><td data-label="Activitat">Dibuix animat</td><td data-label="Tecla"><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd></td><td data-label="Funció">Desfà o refà l'últim traç.</td></tr>
       
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Diacrítics i Accentuació</td><td data-label="Tecla"><kbd>←</kbd> / <kbd>→</kbd></td><td data-label="Funció">Norma anterior / següent.</td></tr>
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Diftongs i hiats</td><td data-label="Tecla">Text / <kbd>Retrocés</kbd></td><td data-label="Funció">Escriu o esborra la separació en síl·labes.</td></tr>
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Diftongs i hiats</td><td data-label="Tecla"><kbd>Intro</kbd></td><td data-label="Funció">Valida la resposta; un cop corregida, carrega un exercici nou.</td></tr>
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Regla DUC</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent.</td></tr>
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Regla DUC</td><td data-label="Tecla"><kbd>→</kbd> / <kbd>N</kbd></td><td data-label="Funció">Genera un nombre nou.</td></tr>
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Concepte UDC</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent o al nombre nou.</td></tr>
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Descomposició, MCM/MCD, Fraccions i Nombres</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent de l'operació.</td></tr>
-      <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Descomposició, MCM/MCD, Fraccions i Nombres</td><td data-label="Tecla"><kbd>N</kbd></td><td data-label="Funció">Genera un exercici nou.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Diacrítics i Accentuació</td><td data-label="Tecla"><kbd>←</kbd> / <kbd>→</kbd></td><td data-label="Funció">Norma anterior / següent.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Diftongs i hiats</td><td data-label="Tecla">Text / <kbd>Retrocés</kbd></td><td data-label="Funció">Escriu o esborra la separació en síl·labes.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Diftongs i hiats</td><td data-label="Tecla"><kbd>Intro</kbd></td><td data-label="Funció">Valida la resposta; un cop corregida, carrega un exercici nou.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Regla DUC</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Regla DUC</td><td data-label="Tecla"><kbd>→</kbd> / <kbd>N</kbd></td><td data-label="Funció">Genera un nombre nou.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Concepte UDC</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent o al nombre nou.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Descomposició, MCM/MCD, Fraccions i Nombres</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent de l'operació.</td></tr>
+      <tr><td data-label="Etapa">Primària</td><td data-label="Activitat">Descomposició, MCM/MCD, Fraccions i Nombres</td><td data-label="Tecla"><kbd>N</kbd></td><td data-label="Funció">Genera un exercici nou.</td></tr>
 
-      <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sintaxi (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd></td><td data-label="Funció">Inicia el nivell fàcil / difícil.</td></tr>
-      <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sintaxi (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Frase nova / Torna al menú.</td></tr>
-      <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Equacions</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td data-label="Funció">Pas següent / Equació nova.</td></tr>
-      <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Polinomis (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td data-label="Funció">Suma / Resta / Multiplicació / Divisió.</td></tr>
-      <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Polinomis (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Exercici nou / Torna al menú.</td></tr>
-      <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sistemes</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td data-label="Funció">Substitució / Igualació / Reducció.</td></tr>
-      <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sistemes</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td data-label="Funció">Pas següent / Sistema nou.</td></tr>
+      <tr><td data-label="Etapa">ESO</td><td data-label="Activitat">Sintaxi (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd></td><td data-label="Funció">Inicia el nivell fàcil / difícil.</td></tr>
+      <tr><td data-label="Etapa">ESO</td><td data-label="Activitat">Sintaxi (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Frase nova / Torna al menú.</td></tr>
+      <tr><td data-label="Etapa">ESO</td><td data-label="Activitat">Equacions</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td data-label="Funció">Pas següent / Equació nova.</td></tr>
+      <tr><td data-label="Etapa">ESO</td><td data-label="Activitat">Polinomis (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td data-label="Funció">Suma / Resta / Multiplicació / Divisió.</td></tr>
+      <tr><td data-label="Etapa">ESO</td><td data-label="Activitat">Polinomis (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Exercici nou / Torna al menú.</td></tr>
+      <tr><td data-label="Etapa">ESO</td><td data-label="Activitat">Sistemes</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td data-label="Funció">Substitució / Igualació / Reducció.</td></tr>
+      <tr><td data-label="Etapa">ESO</td><td data-label="Activitat">Sistemes</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td data-label="Funció">Pas següent / Sistema nou.</td></tr>
 
-      <tr><td data-label="Etapa">Batxillerat</td><td data-label="Aplicació">Derivades i Integrals (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td data-label="Funció">Inicia el nivell fàcil / intermig / difícil.</td></tr>
-      <tr><td data-label="Etapa">Batxillerat</td><td data-label="Aplicació">Derivades i Integrals (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Exercici nou / Torna al menú.</td></tr>
+      <tr><td data-label="Etapa">Batxillerat</td><td data-label="Activitat">Derivades i Integrals (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td data-label="Funció">Inicia el nivell fàcil / intermig / difícil.</td></tr>
+      <tr><td data-label="Etapa">Batxillerat</td><td data-label="Activitat">Derivades i Integrals (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Exercici nou / Torna al menú.</td></tr>
     </tbody>
   </table>
 </div>

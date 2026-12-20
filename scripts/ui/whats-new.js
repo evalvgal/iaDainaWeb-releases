@@ -21,7 +21,7 @@ export function renderWhatsNew(release) {
   const hasBody = release.body && release.body.trim();
 
   const bodyHtml = hasBody
-    ? `<div class="whats-new-body">${renderReleaseBody(release.body)}</div>`
+    ? `<div class="whats-new-body" tabindex="0" role="region" aria-label="Novetats de la versió ${tag}">${renderReleaseBody(release.body)}</div>`
     : '<p class="old-releases-empty">Aquesta versió no inclou cap descripció de novetats.</p>';
 
   host.innerHTML = `

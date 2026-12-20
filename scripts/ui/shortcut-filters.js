@@ -1,4 +1,4 @@
-/** Filtre d'aplicacions de la pestanya «Dreceres de teclat» (columnes «Etapa» i «Aplicació» de la taula). */
+/** Filtre d'activitats de la pestanya «Dreceres de teclat» (columnes «Etapa» i «Activitat» de la taula). */
 
 import { initMultiSelectFilter } from './multi-select-filter.js';
 
@@ -7,11 +7,11 @@ const cellText = (row, label) =>
 
 export function initShortcutFilters() {
   initMultiSelectFilter({
-    prefix: 'shortcut-app',
+    prefix: 'shortcut-activity',
     tableId: 'apps-shortcut-table',
-    allLabel: 'Totes les aplicacions',
-    selectedLabel: 'aplicacions',
-    valueOf: (row) => cellText(row, 'Aplicació'),
+    allLabel: 'Totes les activitats',
+    selectedLabel: 'activitats',
+    valueOf: (row) => cellText(row, 'Activitat'),
     groupOf: (row) => cellText(row, 'Etapa'),
   });
 }
