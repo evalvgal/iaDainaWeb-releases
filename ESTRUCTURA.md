@@ -13,6 +13,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
       quick-guide.html                  Pestanya «Guia ràpida» (per etapes)
       keyboard-shortcuts.html           Pestanya «Dreceres de teclat»
       buttons.html                      Pestanya «Botons d'iaDaina»
+      license.html                      Pestanya «Llicència d'iaDaina»
     Manual/                           PDF del manual (no inclòs en aquest paquet)
 
     styles/
@@ -73,6 +74,7 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
 | Afegir una activitat a la guia ràpida     | partials/quick-guide.html                                       |
 | Afegir una drecera de teclat              | partials/keyboard-shortcuts.html (amb data-label a cada cel·la) |
 | Afegir un botó a la taula de botons       | partials/buttons.html (fila amb data-etapa i data-activitat; el filtre d'activitats s'actualitza sol) |
+| Canviar el text de la llicència           | partials/license.html                                           |
 | Canviar colors                            | styles/base/variables.css                                       |
 | Canviar el repositori de GitHub           | scripts/config.js                                               |
 | Canviar la versió mínima d'un sistema     | index.html (línies «Requereix ...»)                             |
